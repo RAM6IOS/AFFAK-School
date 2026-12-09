@@ -1,0 +1,6 @@
+{
+  "name": "AFFAK School — Formation Professionnelle à Blida",
+  "description": "Site web institutionnel d'AFFAK School à Blida : découverte de l'établissement, catalogue des formations professionnelles, fiches programmes et préinscription.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

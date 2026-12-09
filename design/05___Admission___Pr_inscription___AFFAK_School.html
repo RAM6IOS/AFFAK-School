@@ -1,0 +1,449 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission &amp; Préinscription — AFFAK School · Blida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5b7ae640b4dc9ae8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#142D57',
+        'royal-navy': '#203C70',
+        'elegant-gold': '#C49A3A',
+        'soft-gold': '#DFC078',
+        'light-gray': '#F4F5F8',
+        'dark-text': '#252C38',
+        'primary': '#142D57',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D8E2FF',
+        'on-primary-container': '#001A41',
+        'secondary': '#203C70',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EDF0FF',
+        'on-secondary-container': '#142D57',
+        'accent': '#C49A3A',
+        'on-accent': '#142D57',
+        'accent-soft': '#DFC078',
+        'surface': '#FFFFFF',
+        'on-surface': '#252C38',
+        'surface-container-low': '#F4F5F8',
+        'surface-container': '#EFF0FA',
+        'surface-container-high': '#E1E2EC',
+        'on-surface-variant': '#44474F',
+        'outline': '#747780',
+        'outline-variant': '#C4C6D0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#1B5E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D7F2E3',
+        'on-success-container': '#0A2E1A',
+        'warning': '#795900',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEFD4',
+        'on-warning-container': '#261A00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Radio+Canada+Big:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Institutional Bar -->
+  <div class="bg-primary text-on-primary py-2 border-b border-secondary">
+    <div class="max-w-[1280px] mx-auto px-page-margin lg:px-12 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-on-primary">
+          <span class="material-symbols-outlined text-[16px] text-accent-soft" aria-hidden="true">location_on</span>
+          <span>Blida 09000, Algérie</span>
+        </span>
+        <a href="tel:+213770509880" class="inline-flex items-center gap-1.5 font-body text-body-sm text-on-primary hover:text-accent-soft transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px] text-accent-soft" aria-hidden="true">call</span>
+          <span>+213 770 50 98 80</span>
+        </a>
+      </div>
+      <span class="font-label text-label-md text-accent-soft">Concept de site web · BITA Agency</span>
+    </div>
+  </div>
+
+  <!-- Sticky Corporate Header -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+    <div class="max-w-[1280px] mx-auto px-page-margin lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../accueil/Accueil.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8bNxAebqIcpnaA4IZwNuHHfbYBom1rWxjt8Z-_AvbE-sht3hWejLuLIOFXJbs2PSziZyTS9fhccCqsp0M7Hgk-fPoxITp7QowH7KA22aFJk_PQxdZw3Vj-qiYFMMixEtoU2mpSoTihHczG3LbHZYLOyHNMyLaYie1wzfToAMFB0lAGR8qYLBHfBKjWMJ_LPJ4Ls_sGBAxV7JAycQd920wYEGZV1aoHsr2ZJwQfDFKqMDjkgBRZwAfwic" alt="AFFAK School — آفاق سكول" class="h-14 w-auto object-contain" data-stitch-original-src="3ed77fc50ca5c6c8===../../uploads/764608182_17987603076042632_229561063826-3c3bb1.jpg">
+      </a>
+
+      <nav aria-label="Navigation principale" class="hidden xl:flex items-center gap-gutter-lg">
+        <a href="../accueil/Accueil.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Accueil</a>
+        <a href="../accueil/Accueil.html#apropos" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">À propos</a>
+        <a href="../nos-formations/NosFormations.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Nos formations</a>
+        <a href="../accueil/Accueil.html#entreprise" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Formation en entreprise</a>
+        <a href="../accueil/Accueil.html#actualites" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Actualités</a>
+        <a href="Admission.html" class="font-label text-label-lg text-primary border-b-2 border-accent py-1">Admission</a>
+        <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="Admission.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-accent text-on-accent hover:bg-accent-soft font-label text-label-lg transition-colors duration-state-change">
+          Préinscription
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface text-primary">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-outline-variant bg-surface px-page-margin py-gutter-md">
+      <nav aria-label="Navigation mobile" class="flex flex-col gap-gutter-sm">
+        <a href="../accueil/Accueil.html" class="font-label text-label-lg text-on-surface-variant py-2 pl-3">Accueil</a>
+        <a href="../nos-formations/NosFormations.html" class="font-label text-label-lg text-on-surface-variant py-2 pl-3">Nos formations</a>
+        <a href="Admission.html" class="font-label text-label-lg text-primary py-2 border-l-2 border-accent pl-3">Admission</a>
+        <a href="#contact" class="font-label text-label-lg text-on-surface-variant py-2 pl-3">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-primary text-on-primary py-section-sm border-b border-secondary">
+      <div class="max-w-[1280px] mx-auto px-page-margin lg:px-12 flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-accent-soft uppercase tracking-wider">ADMISSION &amp; PRÉINSCRIPTION</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-on-primary max-w-3xl text-balance">
+          Faites le premier pas vers votre avenir professionnel.
+        </h1>
+        <p class="font-body text-body-lg text-primary-container max-w-2xl text-pretty">
+          Découvrez les étapes d&#39;admission et adressez une demande d&#39;information à l&#39;équipe d&#39;AFFAK School à Blida.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4-Step Journey -->
+    <section class="bg-surface-container-low border-b border-outline-variant py-10">
+      <div class="max-w-[1280px] mx-auto px-page-margin lg:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+        <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-warning font-semibold shrink-0">01</span>
+          <p class="font-title text-title-md text-primary">Choisir une formation</p>
+        </div>
+        <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-warning font-semibold shrink-0">02</span>
+          <p class="font-title text-title-md text-primary">Consulter les informations d&#39;admission</p>
+        </div>
+        <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-warning font-semibold shrink-0">03</span>
+          <p class="font-title text-title-md text-primary">Vérifier les modalités d&#39;inscription</p>
+        </div>
+        <div class="bg-surface border border-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-warning font-semibold shrink-0">04</span>
+          <p class="font-title text-title-md text-primary">Envoyer une demande ou contacter l&#39;établissement</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form & Takwin Info -->
+    <section class="bg-surface py-section">
+      <div class="max-w-[1280px] mx-auto px-page-margin lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Registration Inquiry Form -->
+        <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-md p-gutter-lg lg:p-gutter-xl shadow-sm">
+          <h2 class="font-headline text-headline-md text-primary mb-2">Formulaire de demande de renseignement</h2>
+          <p class="font-body text-body-sm text-on-surface-variant mb-6">
+            Ce formulaire est une démonstration de prise de contact : il ne remplace pas la procédure officielle d&#39;inscription et les données saisies ne sont pas enregistrées sans serveur connecté.
+          </p>
+
+          <form id="admission-form" novalidate class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Nom *</span>
+                <input id="nom" name="nom" type="text" required placeholder="Votre nom" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <span id="err-nom" role="alert" class="hidden font-body text-body-sm text-error">Veuillez saisir votre nom.</span>
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Prénom *</span>
+                <input id="prenom" name="prenom" type="text" required placeholder="Votre prénom" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <span id="err-prenom" role="alert" class="hidden font-body text-body-sm text-error">Veuillez saisir votre prénom.</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-primary">Numéro de téléphone *</span>
+                <input id="telephone" name="telephone" type="tel" inputmode="tel" required placeholder="+213 7XX XX XX XX" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <span id="err-telephone" role="alert" class="hidden font-body text-body-sm text-error">Veuillez indiquer un numéro de téléphone valide.</span>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-primary">Adresse e-mail *</span>
+                <input id="email" name="email" type="email" required placeholder="exemple@domaine.dz" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <span id="err-email" role="alert" class="hidden font-body text-body-sm text-error">Veuillez saisir une adresse e-mail valide.</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-primary">Date de naissance *</span>
+                <input id="naissance" name="naissance" type="date" required class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <span id="err-naissance" role="alert" class="hidden font-body text-body-sm text-error">Veuillez renseigner votre date de naissance.</span>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-lg text-primary">Formation souhaitée *</span>
+                <select id="formation" name="formation" required class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                  <option value>Sélectionnez un domaine</option>
+                  <option value="tourisme">Tourisme</option>
+                  <option value="rh">Ressources Humaines</option>
+                  <option value="comptabilite">Comptabilité &amp; Gestion</option>
+                  <option value="petite-enfance">Petite Enfance</option>
+                  <option value="hotellerie">Gestion Hôtelière</option>
+                </select>
+                <span id="err-formation" role="alert" class="hidden font-body text-body-sm text-error">Veuillez choisir une formation.</span>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-primary">Niveau d&#39;études</span>
+              <input id="niveau" name="niveau" type="text" placeholder="Ex. : Terminale, Licence, Bac+2..." class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-primary">Message</span>
+              <textarea id="message" name="message" rows="3" placeholder="Précisez vos questions concernant les horaires, prérequis ou modalités..." class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none"></textarea>
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label class="inline-flex items-start gap-gutter-sm cursor-pointer">
+                <input id="consent" type="checkbox" class="mt-1 rounded border-outline-variant text-primary focus:ring-primary">
+                <span class="font-body text-body-sm text-on-surface-variant">
+                  J&#39;accepte que les informations saisies soient utilisées dans le cadre de cette démonstration de demande d&#39;information auprès d&#39;AFFAK School. *
+                </span>
+              </label>
+              <span id="err-consent" role="alert" class="hidden font-body text-body-sm text-error">Veuillez cocher la case de consentement pour continuer.</span>
+            </div>
+
+            <div class="pt-2 flex flex-wrap items-center gap-gutter-md">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary hover:bg-secondary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Envoyer ma demande</span>
+              </button>
+            </div>
+
+            <div id="form-success" class="hidden rounded-md bg-success-container border border-success p-gutter-md flex items-start gap-gutter-sm" role="status">
+              <span class="material-symbols-outlined text-[20px] text-on-success-container shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <div>
+                <p class="font-title text-title-md text-on-success-container">Demande validée (démonstration)</p>
+                <p class="font-body text-body-sm text-on-success-container">
+                  Votre formulaire a bien été vérifié. Pour une inscription officielle, veuillez consulter la plateforme Takwin ou contacter directement AFFAK School par téléphone.
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Takwin Official Platform & Direct Contact -->
+        <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="bg-primary text-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-accent-soft uppercase tracking-wider">INSCRIPTION OFFICIELLE</span>
+            <h2 class="font-headline text-headline-sm text-on-primary">Plateforme officielle Takwin</h2>
+            <p class="font-body text-body-md text-primary-container text-pretty">
+              Les annonces publiées par l&#39;établissement mentionnent l&#39;inscription via la plateforme officielle Takwin. Ce formulaire de renseignement ne remplace pas la démarche sur Takwin.
+            </p>
+            <a href="https://www.takwin.dz/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-gutter-lg py-3 rounded bg-accent text-on-accent hover:bg-accent-soft font-label text-label-lg transition-colors duration-state-change w-fit">
+              <span>Accéder à la plateforme Takwin</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-headline text-headline-sm text-primary">Contacter directement l&#39;établissement</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              Avenue Mustapha Benboulaid, Cité Chahid Mustapha Tchaker, N°06 Bis, Blida 09000, Algérie.
+            </p>
+            <div class="flex flex-col gap-2">
+              <a href="tel:+213770509880" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:underline">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+                <span>+213 770 50 98 80</span>
+              </a>
+              <a href="https://wa.me/213770509880" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:underline">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span>Écrire sur WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Institutional Footer -->
+  <footer id="contact" class="bg-primary text-on-primary border-t border-secondary pt-section-sm pb-gutter-xl">
+    <div class="max-w-[1280px] mx-auto px-page-margin lg:px-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-10 border-b border-secondary">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="bg-surface p-2 rounded inline-block w-fit">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8bNxAebqIcpnaA4IZwNuHHfbYBom1rWxjt8Z-_AvbE-sht3hWejLuLIOFXJbs2PSziZyTS9fhccCqsp0M7Hgk-fPoxITp7QowH7KA22aFJk_PQxdZw3Vj-qiYFMMixEtoU2mpSoTihHczG3LbHZYLOyHNMyLaYie1wzfToAMFB0lAGR8qYLBHfBKjWMJ_LPJ4Ls_sGBAxV7JAycQd920wYEGZV1aoHsr2ZJwQfDFKqMDjkgBRZwAfwic" alt="AFFAK School — آفاق سكول" class="h-14 w-auto object-contain" data-stitch-original-src="3ed77fc50ca5c6c8===../../uploads/764608182_17987603076042632_229561063826-3c3bb1.jpg">
+          </div>
+          <p class="font-body text-body-sm text-primary-container">Établissement privé de formation professionnelle à Blida.</p>
+          <p class="font-body text-body-sm text-accent-soft">نكون الكفاءات ... ونبني المستقبل</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-primary mb-1">Navigation</h3>
+          <a href="../accueil/Accueil.html" class="font-body text-body-sm text-primary-container hover:text-accent-soft">Accueil</a>
+          <a href="../nos-formations/NosFormations.html" class="font-body text-body-sm text-primary-container hover:text-accent-soft">Nos formations</a>
+          <a href="Admission.html" class="font-body text-body-sm text-primary-container hover:text-accent-soft">Admission &amp; Préinscription</a>
+          <a href="https://www.takwin.dz/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary-container hover:text-accent-soft">Plateforme Takwin</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-primary mb-1">Coordonnées</h3>
+          <p class="font-body text-body-sm text-primary-container">Avenue Mustapha Benboulaid, Cité Chahid Mustapha Tchaker, N°06 Bis, Blida 09000, Algérie.</p>
+          <a href="tel:+213770509880" class="font-body text-body-sm text-accent-soft hover:underline">+213 770 50 98 80</a>
+          <a href="tel:+21325233901" class="font-body text-body-sm text-primary-container hover:text-accent-soft">+213 25 23 39 01</a>
+          <a href="tel:+21325414756" class="font-body text-body-sm text-primary-container hover:text-accent-soft">+213 25 41 47 56</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-primary mb-1">Réseaux &amp; Contact direct</h3>
+          <a href="https://wa.me/213770509880" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-label text-label-lg px-4 py-2.5 rounded bg-accent text-on-accent hover:bg-accent-soft w-fit">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span>WhatsApp</span>
+          </a>
+          <div class="flex items-center gap-gutter-md pt-2">
+            <a href="https://www.facebook.com/affakschool.Blida/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary-container hover:text-accent-soft underline">Facebook</a>
+            <a href="https://www.instagram.com/affak_school/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary-container hover:text-accent-soft underline">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-primary-container">© 2026 AFFAK School — آفاق سكول. Concept de site web préparé par BITA Agency (non officiel).</p>
+        <p class="font-body text-body-sm text-primary-container">Informations sous réserve de confirmation par l&#39;établissement.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+
+      var form = document.getElementById('admission-form');
+      var successBox = document.getElementById('form-success');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var valid = true;
+          var checks = [
+            { id: 'nom', err: 'err-nom', test: function (v) { return v.trim().length > 0; } },
+            { id: 'prenom', err: 'err-prenom', test: function (v) { return v.trim().length > 0; } },
+            { id: 'telephone', err: 'err-telephone', test: function (v) { return v.trim().length >= 8; } },
+            { id: 'email', err: 'err-email', test: function (v) { return v.indexOf('@') > 0 && v.indexOf('.') > v.indexOf('@'); } },
+            { id: 'naissance', err: 'err-naissance', test: function (v) { return v.trim().length > 0; } },
+            { id: 'formation', err: 'err-formation', test: function (v) { return v.trim().length > 0; } }
+          ];
+          checks.forEach(function (item) {
+            var el = document.getElementById(item.id);
+            var errEl = document.getElementById(item.err);
+            var ok = el && item.test(el.value);
+            if (!ok) {
+              valid = false;
+              if (errEl) errEl.classList.remove('hidden');
+              if (el) el.classList.add('border-error');
+            } else {
+              if (errEl) errEl.classList.add('hidden');
+              if (el) el.classList.remove('border-error');
+            }
+          });
+          var consent = document.getElementById('consent');
+          var errConsent = document.getElementById('err-consent');
+          if (!consent || !consent.checked) {
+            valid = false;
+            if (errConsent) errConsent.classList.remove('hidden');
+          } else {
+            if (errConsent) errConsent.classList.add('hidden');
+          }
+          if (valid && successBox) {
+            successBox.classList.remove('hidden');
+            form.reset();
+          } else if (successBox) {
+            successBox.classList.add('hidden');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
