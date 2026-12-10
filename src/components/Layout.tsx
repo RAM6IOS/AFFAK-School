@@ -1,7 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { MEDIA_ASSETS } from '../data/programs';
 import { UI_COPY, type Language } from '../data/i18n';
-import { ImageWithFallback } from './ImageWithFallback';
 
 export type AppRoute =
   | { page: 'accueil'; anchor?: string }
@@ -135,11 +133,10 @@ export function Layout({
             className="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded cursor-pointer"
             aria-label={t.nav.home}
           >
-            <ImageWithFallback
-              src={MEDIA_ASSETS.logo}
+            <img
+              src="/assets/aistudio/764608182_17987603076042632_2295610638268617119_n_3c3bb193.jpg"
               alt={t.nav.brandAlt}
               className="h-14 w-auto object-contain"
-              variant="logo"
             />
           </button>
 
@@ -294,11 +291,10 @@ export function Layout({
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-10 border-b border-secondary">
             <div className="flex flex-col gap-gutter-md">
               <div className="bg-surface p-2 rounded inline-block w-fit">
-                <ImageWithFallback
-                  src={MEDIA_ASSETS.logo}
+                <img
+                  src="/assets/aistudio/764608182_17987603076042632_2295610638268617119_n_3c3bb193.jpg"
                   alt={t.nav.brandAlt}
                   className="h-14 w-auto object-contain"
-                  variant="logo"
                 />
               </div>
               <p className="font-body text-body-sm text-primary-container">

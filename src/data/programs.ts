@@ -1,4 +1,10 @@
 import type { Language } from './i18n';
+import campusAffakImg from '../assets/images/campus_affak_school_1796895022330.jpg';
+import tourismeImg from '../assets/images/prog_tourisme_1796895023228.jpg';
+import rhImg from '../assets/images/prog_rh_1796895024028.jpg';
+import comptabiliteImg from '../assets/images/prog_comptabilite_1796895022708.jpg';
+import petiteEnfanceImg from '../assets/images/prog_petite_enfance_1796895023353.jpg';
+import hotellerieImg from '../assets/images/prog_hotellerie_1796895023911.jpg';
 
 export interface ProgramSkill {
   title: string;
@@ -38,11 +44,8 @@ export interface TrainingProgram {
 }
 
 export const MEDIA_ASSETS = {
-  logo: 'https://lh3.googleusercontent.com/aida/ALJJyrC8bNxAebqIcpnaA4IZwNuHHfbYBom1rWxjt8Z-_AvbE-sht3hWejLuLIOFXJbs2PSziZyTS9fhccCqsp0M7Hgk-fPoxITp7QowH7KA22aFJk_PQxdZw3Vj-qiYFMMixEtoU2mpSoTihHczG3LbHZYLOyHNMyLaYie1wzfToAMFB0lAGR8qYLBHfBKjWMJ_LPJ4Ls_sGBAxV7JAycQd920wYEGZV1aoHsr2ZJwQfDFKqMDjkgBRZwAfwic',
-  heroClassroom:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCLT9N41xSQav79ex8ZBUSL9eQQ4ViPxvLYWMJn8flhA5bmta3XCaa1KN_WD1oppyrICya8kUz8SFKFpX66AD0vqVFMN_r7HomwQ4oAYGTo47paUoQNymxya9Ho52Pk2DQo1QvVmmJq5y4NjaYa60gfaYWlBZUd5hebNNAkYRFKT26CKWnE5ajrW8oj4ULxSYPNxT3N3EhaOvoALTh5dZev8AFMcOMRfSkIBgN2cCc0z546AN8_Oz5q7w',
-  campusEnvironment:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAnuE7ikb4JLdXBJEhpN2LQVF33ICZ1BNjY9cNED_okmATnLfi_xQK9CPiPnJoDhezyvMuzGnlIb5pnjnCuy34N4KI0CGAEYhQVkqNlV9h4sa6cTZr2TfCfuBI1LvhwRDSgm9dqbNLc3z6err027tjF0HnlZJXsUyN9TdJHkWk-bugkZxBwaCIQoKeSx1iz5nNrU4cXgNgUPW8nqU0VcTZ8nsyoB5AkLYpFHZ7FslTRuyUjarnjbOvSe3DERkI',
+  heroClassroom: campusAffakImg,
+  campusEnvironment: campusAffakImg,
 };
 
 export const TRAINING_PROGRAMS: TrainingProgram[] = [
@@ -50,8 +53,7 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     id: 'tourisme',
     index: '01',
     slug: 'tourisme',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCjtH6stLnSbPGt9yfbQ4T_MoM2ObAqa7keJHk9sbAsyxnwBZ16rgnyCw8XqMprFUFCYOGl0cByo0GWtHp48Jf5iB2Z3skvwmNY5bzJk1GKGZ02k_1iLYDLQT0nPWCMYOuGZ_mk7plFTJ8czrSDxDertOKHRyqIrZjW_MVHm9OAMI4BTqG2rk-MCdjs4LnSL9WN3V13qByL1n8cA-04OzPliA1yYkF5hoLwv0bx9MAoyVx53ZytMl8',
+    imageUrl: tourismeImg,
     imageAlt: {
       fr: 'Formation Tourisme',
       ar: 'تكوين السياحة',
@@ -164,8 +166,7 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     id: 'rh',
     index: '02',
     slug: 'ressources-humaines',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA7X9UlqxYY_L7yiNlzJlqb3qIYT1odoSzDblB-B4JNCR0_44Err_Btg07zFN1dUBqgEOkKG_z7awpQfD5RMb9iOTuCIANOme1PWnIn7fh_jJiHCNXy_UwUgYptzvW61v47IEG2i9WcKEA033xlcufTjsL77_d3xsXiXvfgb2uzWhVa2fJvXMWkJVs7CZXVgPgkHu5SOKlvQzrgvQ7WkD4cCgowuprJ0eF8ZJctruJdLwk',
+    imageUrl: rhImg,
     imageAlt: {
       fr: 'Formation Ressources Humaines',
       ar: 'تكوين الموارد البشرية',
@@ -279,8 +280,7 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     id: 'comptabilite',
     index: '03',
     slug: 'comptabilite-gestion',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBn11XnpqurwiYbIJ7fTBxNi6u1DULCI37LFgRgfUE04mfb5SThfYwq1PmGw2fuvYE3rG1gDy4pl6P9lDqpq2sn_8fh4JNqlV42Y83QSed-bGnEVvQltNEex2cryTARXoW252BBjZYK1226dhhlJp4FT5DCT2kP4WsZtVAJ-vKo78_k08x6HUcSNlP4QrYJPlP12yxGoie6jznZEM5X45EL7qUs_NoeWl7VMwLG6b0-XlRQ7zqedkeDANqXKQ',
+    imageUrl: comptabiliteImg,
     imageAlt: {
       fr: 'Formation Comptabilité & Gestion',
       ar: 'تكوين المحاسبة والتسيير',
@@ -393,8 +393,7 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     id: 'petite-enfance',
     index: '04',
     slug: 'petite-enfance',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCRchkzQj2AIP7ZFs4CXRFhyGtInr-hQ1cZqvfMaKZycC6HSfzEqVvlz5QROmFjlDczE56FmuZ-zrfUKeFEGOgcs7WdVK0mtZumrO_bIqTC7dIr1zMCCT9F-0IrfG_NYxxfJtKakDvofNJamvSY8dUdH-ViZyeBmFro7Hvnhpg5_Ml8XkpIVu3UltmJBn7OpnU1HTx-6XwbCSwJ9skYSvYIcWQWCV3NDTGVbUPD6Krw1PGWX-13ispXswqu-4o',
+    imageUrl: petiteEnfanceImg,
     imageAlt: {
       fr: 'Formation Petite Enfance',
       ar: 'تكوين الطفولة المبكرة',
@@ -507,8 +506,7 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     id: 'hotellerie',
     index: '05',
     slug: 'gestion-hoteliere',
-    imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAEEmVC50lGk74SPGCgfsfE7oHvfJIHpB13FcEh4DUhNzIRgqKwQt1rC9z2w0yPvhWvnAkUllb1sldDLIPBHUYOclc2ZPFVUyILR0jgbrirfZnru2tbJDg5UbHllLwK7QhMK0fQlZsoANZdpn4_gitfExS9h1ROo0_dnej58_Zdoh9b_zKZVloBRjs6fLuuQyQSG77VQmCBedA0cOTqVOcMOjPCks6ZJC1ObrnPOxZqC0VZ3RZ8Xo5XEes',
+    imageUrl: hotellerieImg,
     imageAlt: {
       fr: 'Formation Gestion Hôtelière',
       ar: 'تكوين التسيير الفندقي',
